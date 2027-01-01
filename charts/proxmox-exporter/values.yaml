@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=values.schema.json
 image:
   repository: "prompve/prometheus-pve-exporter"
   # If not set will use Chart.AppVersion
@@ -16,6 +17,10 @@ containerPorts:
   http: 9221
 
 annotations: {}
+
+# Container security context
+securityContext:
+  allowPrivilegeEscalation: false
 
 service:
   type: ClusterIP

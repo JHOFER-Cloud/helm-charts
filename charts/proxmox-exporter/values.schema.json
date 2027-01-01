@@ -244,6 +244,20 @@
       "title": "secretRef",
       "type": "object"
     },
+    "securityContext": {
+      "description": "Container security context",
+      "properties": {
+        "allowPrivilegeEscalation": {
+          "default": false,
+          "required": [],
+          "title": "allowPrivilegeEscalation",
+          "type": "boolean"
+        }
+      },
+      "required": [],
+      "title": "securityContext",
+      "type": "object"
+    },
     "service": {
       "properties": {
         "nodePorts": {
